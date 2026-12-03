@@ -1,0 +1,14 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[headers]]
+  for = "/audio/*.aac"
+  [headers.values]
+    Content-Type = "audio/aac"
+    Accept-Ranges = "bytes"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

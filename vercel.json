@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/audio/(.*)\\.aac",
+      "headers": [
+        { "key": "Content-Type", "value": "audio/aac" },
+        { "key": "Accept-Ranges", "value": "bytes" }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/((?!assets/|audio/|images/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

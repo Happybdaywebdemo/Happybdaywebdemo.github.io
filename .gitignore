@@ -1,0 +1,9 @@
+node_modules
+dist
+.vercel
+.DS_Store
+*.local
+*.tsbuildinfo
+chatlogs.md
+yung_kai_*.aac
+.gh-test-dist

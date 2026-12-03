@@ -1,0 +1,3 @@
+/audio/*.aac
+  Content-Type: audio/aac
+  Accept-Ranges: bytes
